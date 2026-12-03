@@ -22,17 +22,20 @@
 <p>Clipbot is used only by its operator, on accounts the operator owns. It is not offered to the public, and no other people sign in to it.</p>
 
 <h2>Google and YouTube data Clipbot accesses</h2>
-<p>When the operator signs in with Google, Clipbot asks for two permissions on the operator's own YouTube channels:</p>
+<p>When the operator signs in with Google, Clipbot asks for three permissions on the operator's own YouTube channels:</p>
 <ul>
   <li><strong>Upload videos</strong> (<code>youtube.upload</code>), to post clips and compilations to those channels.</li>
-  <li><strong>View the channel</strong> (<code>youtube.readonly</code>), to read view, like and comment counts for videos Clipbot uploaded.</li>
+  <li><strong>View the channel</strong> (<code>youtube.readonly</code>), to read, for videos Clipbot uploaded, their view, like and comment counts and whether anything limits who can see them (private, blocked in some countries, age-restricted, made for kids); and, for the channel, its subscriber, view and video counts.</li>
+  <li><strong>View YouTube Analytics reports</strong> (<code>yt-analytics.readonly</code>), to read, for videos Clipbot uploaded, minutes watched, average view duration, average percentage viewed and subscribers gained; and, for the channel, Shorts views over 90 days and long-form watch hours over 365 days, to track progress toward the YouTube Partner Program.</li>
 </ul>
-<p>Clipbot does not access any other Google data, and does not read anyone else's account.</p>
+<p>Clipbot does not access any other Google data, does not read anyone else's account or videos, and collects nothing about viewers (no names, IDs, demographics or comments).</p>
 
 <h2>How the data is stored and used</h2>
 <ul>
-  <li>The sign-in tokens and the video statistics are stored only on the operator's own computer, in local files.</li>
-  <li>The data is used only to upload videos and to show the operator how those videos perform.</li>
+  <li>The sign-in tokens and the video and channel statistics are stored only on the operator's own computer, in local files.</li>
+  <li>The data is used only to upload videos and to show the operator how those videos perform, on a dashboard on that computer and in private alerts to the operator. Clipbot uses it to decide which clips to post first, when, and how many a day.</li>
+  <li>Figures Clipbot works out from this data (for example a video's views compared with the channel's typical video) are its own calculations and are labelled as such.</li>
+  <li>Each video's statistics are refreshed until it is 30 days old. Clipbot uses the operator's sign-in every day it runs, so it confirms it is still authorized far more often than every 30 days.</li>
   <li>Clipbot does not sell, share or transfer this data to anyone, and does not use it for advertising.</li>
 </ul>
 <p>Clipbot's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
@@ -46,7 +49,7 @@
 <h2>Removing access and deleting data</h2>
 <ul>
   <li>Clipbot's access to a Google account can be revoked at any time from the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>.</li>
-  <li>Deleting Clipbot's local files (its database and token files) removes all data it stored.</li>
+  <li>Deleting Clipbot's local files (its database and token files) removes all data it stored. If access is revoked, the operator deletes these files within 7 days.</li>
   <li>Requests about this policy, or about a clip that features you, can be sent to <a href="mailto:[YOUR EMAIL]">[YOUR EMAIL]</a>.</li>
 </ul>
 
